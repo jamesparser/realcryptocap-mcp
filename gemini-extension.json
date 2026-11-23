@@ -1,0 +1,11 @@
+{
+  "name": "realcryptocap",
+  "version": "1.0.0",
+  "description": "Live crypto prices (HTX primary source), real market cap rankings, coin comparisons, AI market brief, headlines and RealCryptoCap Pro market data.",
+  "mcpServers": {
+    "realcryptocap": {
+      "httpUrl": "https://realcryptocap.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

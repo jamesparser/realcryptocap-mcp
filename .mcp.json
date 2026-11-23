@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "realcryptocap": {
+      "type": "http",
+      "url": "https://realcryptocap.com/mcp"
+    }
+  }
+}
