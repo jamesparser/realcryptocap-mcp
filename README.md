@@ -26,6 +26,7 @@ Plans: [realcryptocap.com/api](https://realcryptocap.com/api) (card or crypto ch
 
 - **Claude:** add RealCryptoCap from the Connectors directory, or Settings → Connectors → Add custom connector with the sign-in URL.
 - **Claude Code / Grok Build:** install this repo as a plugin, or `claude mcp add --transport http realcryptocap https://realcryptocap.com/mcp`.
+- **Kiro:** [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=realcryptocap&config=%7B%22url%22%3A%22https%3A//realcryptocap.com/mcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 - **Antigravity:** `agy plugin install https://github.com/jamesparser/realcryptocap-mcp`
 - **Gemini CLI:** `gemini extensions install https://github.com/jamesparser/realcryptocap-mcp`
 - **Cursor, VS Code, Windsurf, Hermes, OpenClaw and other MCP clients:**
@@ -53,6 +54,9 @@ Official MCP Registry name: `com.realcryptocap/realcryptocap`.
 - The only credential is your optional RealCryptoCap API key (or OAuth sign-in), sent to realcryptocap.com.
 - No local code runs: this repo contains configuration and a usage skill only.
 
-Support: contact@realcryptocap.com · [Privacy & terms](https://realcryptocap.com/legal)
+## Support and privacy
+
+- Support: [contact@realcryptocap.com](mailto:contact@realcryptocap.com)
+- Privacy policy and terms: [realcryptocap.com/legal](https://realcryptocap.com/legal)
 
 Market data, not financial advice. MIT licensed.
