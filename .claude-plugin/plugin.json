@@ -1,5 +1,6 @@
 {
   "name": "realcryptocap",
+  "displayName": "RealCryptoCap",
   "version": "1.0.0",
   "description": "Live crypto prices (HTX primary source), real market cap rankings of native crypto, coin comparisons, an AI market brief and headlines, plus RealCryptoCap Pro market datasets.",
   "author": {
@@ -17,5 +18,8 @@
     "prices",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://realcryptocap.com/legal"
+  "privacyPolicyUrl": "https://realcryptocap.com/legal",
+  "supportUrl": "mailto:contact@realcryptocap.com",
+  "documentationUrl": "https://realcryptocap.com/api",
+  "termsOfServiceUrl": "https://realcryptocap.com/legal"
 }
