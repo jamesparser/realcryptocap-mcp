@@ -2,10 +2,20 @@
   "name": "realcryptocap",
   "version": "1.0.0",
   "description": "Live crypto prices (HTX primary source), real market cap rankings of native crypto, coin comparisons, an AI market brief and headlines, plus RealCryptoCap Pro market datasets.",
-  "author": { "name": "RealCryptoCap", "url": "https://realcryptocap.com" },
+  "author": {
+    "name": "RealCryptoCap",
+    "url": "https://realcryptocap.com"
+  },
   "homepage": "https://realcryptocap.com/api",
   "repository": "https://github.com/jamesparser/realcryptocap-mcp",
   "license": "MIT",
-  "keywords": ["realcryptocap", "crypto", "bitcoin", "market-data", "prices", "mcp"],
-  "logo": "assets/logo.svg"
+  "keywords": [
+    "realcryptocap",
+    "crypto",
+    "bitcoin",
+    "market-data",
+    "prices",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://realcryptocap.com/legal"
 }
