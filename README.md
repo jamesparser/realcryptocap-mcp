@@ -26,7 +26,8 @@ Plans: [realcryptocap.com/api](https://realcryptocap.com/api) (card or crypto ch
 
 - **Claude:** add RealCryptoCap from the Connectors directory, or Settings → Connectors → Add custom connector with the sign-in URL.
 - **Claude Code / Grok Build:** install this repo as a plugin, or `claude mcp add --transport http realcryptocap https://realcryptocap.com/mcp`.
-- **Gemini CLI / Antigravity:** `gemini extensions install https://github.com/jamesparser/realcryptocap-mcp`
+- **Antigravity:** `agy plugin install https://github.com/jamesparser/realcryptocap-mcp`
+- **Gemini CLI:** `gemini extensions install https://github.com/jamesparser/realcryptocap-mcp`
 - **Cursor, VS Code, Windsurf, Hermes, OpenClaw and other MCP clients:**
 
 ```json

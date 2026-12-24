@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "realcryptocap",
+  "displayName": "RealCryptoCap",
+  "version": "1.0.0",
+  "description": "Live crypto prices (HTX primary source), real market cap rankings of native crypto, coin comparisons, an AI market brief and headlines, plus RealCryptoCap Pro market datasets.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What are BTC, ETH and SOL trading at right now?",
+    "Show the top 10 cryptocurrencies by real market cap",
+    "Give me today's crypto market brief"
+  ],
+  "author": {
+    "name": "RealCryptoCap",
+    "url": "https://realcryptocap.com"
+  },
+  "homepage": "https://realcryptocap.com/api",
+  "repository": "https://github.com/jamesparser/realcryptocap-mcp",
+  "license": "MIT",
+  "keywords": ["realcryptocap", "crypto", "bitcoin", "market-data", "prices", "mcp"]
+}
